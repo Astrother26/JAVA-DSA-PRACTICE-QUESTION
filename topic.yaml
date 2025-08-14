@@ -1,0 +1,43 @@
+
+---
+
+## 🧠 Topics Covered
+
+- 📊 **Array** — Traversals, Kadane’s Algorithm, Prefix Sum, Two Pointer methods.
+- 🔍 **Binary Search Questions** — Search in Rotated Array, Lower/Upper Bound, etc.
+- ⚡ **Bit Manipulation** — XOR tricks, Set/Unset bits, Power of Two checks.
+- 🏆 **Dynamic Programming (DP)** — Fibonacci, Knapsack, LIS, and more.
+- 🌐 **Graph** — BFS, DFS, Dijkstra, Topological Sort.
+- 💰 **Greedy Algorithms** — Activity Selection, Huffman Coding.
+- 🔄 **Recursion** — Backtracking, Subsets, N-Queens.
+- 📈 **Sorting Algorithms** — Merge Sort, Quick Sort, Heap Sort.
+- 📦 **Stack & Queue** — Min Stack, Queue using Stacks, Sliding Window.
+- ✂ **Strings** — Palindrome checks, Anagram, Pattern Matching.
+
+---
+
+## ✨ Features
+
+✅ Clean, readable code with **meaningful comments**.  
+✅ Multiple approaches for complex problems.  
+✅ **Optimized solutions** with time & space complexity analysis.  
+✅ Beginner-friendly explanations for tricky logic.
+
+---
+
+## 📸 Example Problem: Fibonacci (DP + Recursion)
+
+```javascript
+// Recursive Approach
+function fib(n) {
+    if (n <= 1) return n;
+    return fib(n - 1) + fib(n - 2);
+}
+
+// DP Approach (Memoization)
+function fibDP(n, memo = {}) {
+    if (n in memo) return memo[n];
+    if (n <= 1) return n;
+    memo[n] = fibDP(n - 1, memo) + fibDP(n - 2, memo);
+    return memo[n];
+}
